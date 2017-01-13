@@ -1,1 +1,1 @@
-in-progress... see also <examples>
+in-progress... see also [[examples]]
